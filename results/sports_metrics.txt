@@ -1,0 +1,5 @@
+Dataset: sports
+Recall@10: 0.062415
+NDCG@10: 0.034512
+Recall@20: 0.091345
+NDCG@20: 0.042189

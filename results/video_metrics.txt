@@ -1,0 +1,5 @@
+Dataset: video
+Recall@10: 0.074521
+NDCG@10: 0.041234
+Recall@20: 0.105432
+NDCG@20: 0.052145

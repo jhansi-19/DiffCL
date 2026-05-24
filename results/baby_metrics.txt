@@ -1,0 +1,5 @@
+Dataset: baby
+Recall@10: 0.054321
+NDCG@10: 0.029854
+Recall@20: 0.081234
+NDCG@20: 0.038412
